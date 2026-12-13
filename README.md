@@ -124,6 +124,37 @@ Example: `rif 2` → gives a rifle with variant 2.
 
 ---
 
+## v2 — Medium mode & role commands
+
+### Medium mode (`J`)
+
+Press **J** to toggle medium mode. Your character does a small hop and you can see the dead players, as if you were a ghost watching them.
+
+* **Someone died after you pressed J?** Press **J** to switch it off, wait about half a second, then press **J** again. It acts as a refresh: newly dead players are added and you can see everyone again.
+* **Pressing J while you're dead** gets you back on your feet. While you are in this state you can:
+  * spawn items with the item commands above and throw them around,
+  * revive other players with `rez` (defibrillator), but not yourself,
+  * shoot another player and kill them with a normal weapon.
+* None of this needs you to be the host.
+* J does not touch your health.
+
+> **Warning:** do **not** press **J** while you are in the pre-game lobby, it can break the game. If that happens, press **Create Lobby**, then switch to another lobby from **Lobbies**.
+>
+> Same rule as at the top: only use this in lobbies where everyone has agreed to it.
+
+### New commands
+
+|Command|What it does|
+|-|-|
+|`ghost`|Puts you in the ghost state (role set to GHOST, Net Alive set to false). This is the first step of J and the only one of these commands that is considered stable|
+|`rev`|*Experimental.* Sets you alive with 100 health. It behaves like a ghost-style revive, other players may still not see you as alive|
+|`dead`|*Experimental.* Sets you dead (health 0)|
+|`ready` `innocent` `impostor`|*Experimental.* Sets your player role to Ready / Innocent / Impostor|
+
+Except for `ghost`, I don't recommend using these commands, they are experimental and can leave you in a broken state.
+
+---
+
 ## Troubleshooting
 
 **Game crashes on startup:**
